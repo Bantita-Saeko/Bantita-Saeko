@@ -2,7 +2,10 @@
 
 Quality Assurance & Software Testing enthusiast, focusing on automated web/API testing and IoT systems.
 
-- **Focus:** Manual & Automated Testing (Robot Framework, Playwright, Selenium), API Testing (Postman)
-- **Tech Stack:** Python, PHP, JavaScript, HTML/CSS, SQL
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=selenium,postman,py,ts,js,php,mysql,git,github&theme=light" />
+</p>
+
+- **Testing Tools:** Robot Framework, Playwright, Selenium, Postman, JMeter, Artillery, Google Lighthouse
 - **Portfolio:** [bantita-saeko.github.io/Portfolio](https://bantita-saeko.github.io/Portfolio/)
 - **Contact:** m51bantita@gmail.com
